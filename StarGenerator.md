@@ -1,4 +1,4 @@
-# `class StarGenerator : Monobehaviour`
+# `class StarGenerator : MonoBehaviour`
 
 ## Description
 Generates a set of **star meshes** from a table of star data to be used inside a **skybox**.
