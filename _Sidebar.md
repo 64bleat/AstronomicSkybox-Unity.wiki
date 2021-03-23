@@ -1,4 +1,4 @@
-## [Components](./Components)
-* [StarGenerator](./Components#stargenerator)
+## Components
+* [StarGenerator](./StarGenerator)
 * StarPositioner
 * TimeManager
