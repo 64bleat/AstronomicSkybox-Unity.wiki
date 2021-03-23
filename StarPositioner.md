@@ -31,5 +31,6 @@ float latitude(deg) | horizontal earth coordinates
 float longitude(deg) | vertical earth coordinates
 
 # Methods
+Method|Description
 -|-
 void SetSky(DateTime time) | Orient the StarPositioner to a specific date and time
