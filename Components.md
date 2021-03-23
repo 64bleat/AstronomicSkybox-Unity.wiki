@@ -8,4 +8,4 @@ a prefab or keep them internal within the scene.
 ## Fields
 Field|Description
 -|-
-string **starDataPath ** |  Path to a star data file in a Resources folder.
+string **starDataPath** |  Path to a star data file in a Resources folder.
