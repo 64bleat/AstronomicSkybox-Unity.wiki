@@ -17,16 +17,16 @@ Transform **equatorialCoordinates** | Equatorial coordinate transform.
 Transform **eclipticCoordinates** | Ecliptic coordinate transform. Sun and stars go here.
 Transform **ambientCluster** | Follows sunRotator, but remains flat. Handles ambient lighting.
 Material **starMaterial** | The same material that is applied to the star meshes.
-Light **sunLight **| Sun light
-Light **moonLight **| Light reflected off the moon
-Light[] **ambientLights **| lights belonging to ambientCluster
-float **sunIntensity **| maximum sun intensity
-float **moonIntensity **| maximum moon intensity
-float **ambientIntensity **| maximum ambient intensity
-Color **dayColor **| Sun light color at zenith
-Color **duskColor **| sun light color at horizon
-Color **dayFogColor **| fog color when sun is at zenith
-Color **nightFogColor **| fog color when sun is below the horizon
+Light **sunLight**| Sun light
+Light **moonLight**| Light reflected off the moon
+Light[] **ambientLights**| lights belonging to ambientCluster
+float **sunIntensity**| maximum sun intensity
+float **moonIntensity**| maximum moon intensity
+float **ambientIntensity**| maximum ambient intensity
+Color **dayColor**| Sun light color at zenith
+Color **duskColor**| sun light color at horizon
+Color **dayFogColor**| fog color when sun is at zenith
+Color **nightFogColor**| fog color when sun is below the horizon
 float **latitude**(deg) | horizontal earth coordinates
 float **longitude**(deg) | vertical earth coordinates
 
