@@ -1,1 +1,4 @@
-Sidebar
+## Components
+* StarGenerator
+* StarPositioner
+* TimeManager
