@@ -1,3 +1,4 @@
+* [Home](./Home)
 ## Components
 * [StarGenerator](./StarGenerator)
 * [StarPositioner](./StarPositioner)
